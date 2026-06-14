@@ -1,0 +1,6 @@
+# compiled binary output
+/bin/
+
+# test coverage profile + rendered report (make cover / cover-html)
+.cover
+cover.html
